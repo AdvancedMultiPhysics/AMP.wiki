@@ -1,3 +1,3 @@
-[Building AMP](https://bitbucket.org/AdvancedMultiPhysics/amp/wiki/BuildAndTest)
+[Building AMP](https://github.com/AdvancedMultiPhysics/AMP/wiki/BuildAndTest)
 
-[AMP Directory Structure](https://bitbucket.org/AdvancedMultiPhysics/amp/wiki/AMPDirStructure)
+[AMP Directory Structure](https://github.com/AdvancedMultiPhysics/amp/wiki/AMPDirStructure)
